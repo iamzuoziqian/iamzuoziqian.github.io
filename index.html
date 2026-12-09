@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>左子仟 · 产品作品集</title>
+<style>
+:root{
+  --bg:#F6F8FB;
+  --card:#FFFFFF;
+  --text:#1B2333;
+  --text-2:#5A6478;
+  --text-3:#8A93A6;
+  --line:#E4E8F0;
+  --line-2:#EFF2F7;
+  --blue:#2563EB;
+  --blue-dark:#1D4FD8;
+  --blue-soft:#EEF3FE;
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:15px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* ---------- 顶部 ---------- */
+.hero{padding:76px 0 48px}
+.eyebrow{
+  display:inline-block;font-size:12.5px;letter-spacing:.08em;color:var(--blue);
+  background:var(--blue-soft);border-radius:999px;padding:5px 14px;margin-bottom:20px;
+}
+.hero h1{
+  margin:0 0 10px;font-size:40px;line-height:1.25;font-weight:600;letter-spacing:-.01em;
+}
+.hero .sub{color:var(--text-2);font-size:15px;margin:0 0 22px}
+.hero .lead{
+  margin:0;max-width:660px;font-size:16.5px;line-height:1.95;color:var(--text-2);
+}
+.hero .lead b{color:var(--text);font-weight:600}
+.hero-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+
+/* ---------- 按钮 ---------- */
+.btn{
+  display:inline-flex;align-items:center;gap:7px;
+  font-size:14px;line-height:1;padding:12px 20px;border-radius:10px;
+  border:1px solid var(--line);background:#fff;color:var(--text);
+  transition:.16s;text-decoration:none !important;white-space:nowrap;
+}
+.btn:hover{border-color:#C9D2E3;background:#FBFCFE}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn.primary:hover{background:var(--blue-dark);border-color:var(--blue-dark)}
+
+/* ---------- 作品卡 ---------- */
+.work{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:40px 40px 36px;margin-bottom:26px;
+}
+.work-top{display:flex;align-items:flex-start;gap:18px;margin-bottom:22px}
+.no{
+  flex:none;font-size:13px;font-weight:600;color:var(--blue);background:var(--blue-soft);
+  border-radius:9px;padding:7px 11px;line-height:1;margin-top:5px;
+}
+.work-top h2{margin:0;font-size:23px;line-height:1.4;font-weight:600;letter-spacing:-.005em}
+.work-meta{margin:6px 0 0;font-size:13.5px;color:var(--text-3)}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-left:auto;flex:none;padding-top:4px}
+.tag{
+  font-size:12px;line-height:1;padding:6px 11px;border-radius:999px;
+  background:#F2F5FA;color:var(--text-2);border:1px solid var(--line-2);
+}
+.tag.on{background:#EAF7F0;color:#1B7A4B;border-color:#D3EBDF}
+
+.lead-line{
+  margin:0 0 26px;font-size:15.5px;line-height:1.9;color:var(--text-2);
+  padding-left:14px;border-left:3px solid var(--blue);
+}
+
+/* ---------- 截图 ---------- */
+.shot{margin:0 0 30px}
+.shot img{
+  display:block;width:100%;height:auto;border-radius:12px;
+  border:1px solid var(--line);background:#F1F4F9;cursor:zoom-in;transition:.18s;
+}
+.shot img:hover{border-color:#B9C6DE}
+
+/* ---------- 正文两栏 ---------- */
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-bottom:28px}
+.cols h3{
+  margin:0 0 12px;font-size:14px;font-weight:600;color:var(--text);
+  letter-spacing:.01em;
+}
+.cols p{margin:0 0 10px;font-size:14.5px;line-height:1.9;color:var(--text-2)}
+.cols ul{margin:0;padding:0;list-style:none}
+.cols li{
+  position:relative;padding-left:16px;margin-bottom:11px;
+  font-size:14.5px;line-height:1.85;color:var(--text-2);
+}
+.cols li:last-child{margin-bottom:0}
+.cols li::before{
+  content:"";position:absolute;left:0;top:11px;width:5px;height:5px;
+  border-radius:50%;background:var(--blue);opacity:.5;
+}
+.cols li b{color:var(--text);font-weight:600}
+
+/* ---------- 数字条 ---------- */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:12px;
+  padding:22px 0;border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2);
+  margin-bottom:26px;
+}
+.stat{padding:0 4px;border-left:1px solid var(--line-2);padding-left:16px}
+.stat:first-child{border-left:none;padding-left:0}
+.stat .n{font-size:24px;font-weight:600;color:var(--blue);line-height:1.2;letter-spacing:-.01em}
+.stat .n small{font-size:14px;font-weight:500;margin-left:1px}
+.stat .l{font-size:12.5px;color:var(--text-3);margin-top:3px;line-height:1.5}
+
+/* ---------- 原型画廊 ---------- */
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:0 0 30px;align-items:start}
+.gallery figure{margin:0}
+.gallery img{
+  display:block;width:100%;height:auto;border-radius:10px;
+  border:1px solid var(--line);background:#F1F4F9;cursor:zoom-in;
+  transition:.18s;
+}
+.gallery img:hover{border-color:#B9C6DE}
+.gallery figcaption{
+  font-size:12.5px;color:var(--text-3);margin-top:8px;padding-left:2px;
+}
+
+/* ---------- 底部链接 ---------- */
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+
+/* ---------- 页脚 ---------- */
+footer{
+  padding:44px 0 64px;color:var(--text-3);font-size:13.5px;
+  border-top:1px solid var(--line);margin-top:40px;
+}
+footer p{margin:0 0 6px}
+
+/* ---------- 灯箱 ---------- */
+.lightbox{
+  position:fixed;inset:0;background:rgba(18,24,38,.86);display:none;
+  align-items:center;justify-content:center;padding:40px;z-index:99;cursor:zoom-out;
+}
+.lightbox.open{display:flex}
+.lightbox img{max-width:100%;max-height:92vh;border-radius:10px}
+
+/* ---------- 打印目录（屏幕不显示） ---------- */
+.toc,.cover-strip,.cover-tags{display:none}
+
+/* ---------- 打印 / 导出 PDF ---------- */
+@media print{
+  .cover-tags{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-top:-6px}
+  .cover-tags .tag{font-size:11px;padding:7px 14px;background:#fff;border:1px solid #E4E8F0;color:#5A6478}
+  .cover-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0}
+  .cover-strip figure{margin:0}
+  .cover-strip img{width:100%;height:300px;object-fit:cover;object-position:center top;
+    border:1px solid #E4E8F0;border-radius:9px;background:#fff;display:block}
+  .cover-strip figcaption{font-size:10.5px;color:#5A6478;margin-top:7px;text-align:center}
+  .toc{display:block;background:#fff;border:1px solid #E4E8F0;border-radius:11px;
+    padding:6px 18px 6px;break-inside:avoid}
+  .toc a{display:block;padding:11px 2px;border-bottom:1px solid #EFF2F7;color:#1B2333;
+    font-size:12.5px;text-decoration:none;font-weight:600}
+  .toc a:last-child{border-bottom:none}
+  .toc a span{display:inline-block;width:38px;color:#2563EB}
+  *{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important}
+  @page{size:A4;margin:10mm 9mm}
+  html,body{background:#F6F8FB !important}
+  body{font-size:10.5px;line-height:1.65;zoom:0.86}
+  .wrap{max-width:none;padding:0}
+  .hero{padding:0 0 14px;display:flex;flex-direction:column;
+    min-height:316mm;break-after:page;page-break-after:always}
+  .hero-main{flex:none}
+  .cover-strip{flex:none;margin-top:auto !important}
+  .cover-tags{flex:none;margin-top:9px !important}
+  .toc{flex:none;margin-top:auto !important}
+  .hero h1{font-size:34px}
+  .hero .lead{font-size:11px;line-height:1.7;max-width:none}
+  .work{padding:16px 16px 14px;margin-bottom:12px;border-radius:10px;break-inside:avoid;page-break-inside:avoid}
+  .work-top{margin-bottom:12px;break-after:avoid;break-inside:avoid}
+  .work-top h2{font-size:16px}
+  .lead-line{font-size:11px;margin-bottom:12px;break-inside:avoid;break-after:avoid}
+  .shot{margin-bottom:14px;break-inside:avoid}
+  .shot img{max-height:300px;width:auto;max-width:100%;object-fit:contain;margin:0 auto;display:block}
+  .cols{display:grid !important;grid-template-columns:1fr 1fr !important;column-gap:22px !important;row-gap:8px}
+  .cols h3{font-size:11px;margin-bottom:7px;break-after:avoid}
+  .cols p,.cols li{font-size:10.5px;line-height:1.65}
+  .cols li{margin-bottom:6px;break-inside:avoid}
+  .stats{display:grid !important;grid-template-columns:repeat(4,1fr) !important;gap:10px;padding:12px 0;margin-bottom:12px}
+  .stat .n{font-size:18px}
+  .gallery{display:grid !important;grid-template-columns:repeat(3,1fr) !important;gap:10px;margin-bottom:12px}
+  .gallery img{width:100%;height:132px;object-fit:contain;object-position:top center;background:#F1F4F9}
+  .gallery figcaption{font-size:9.5px;margin-top:5px}
+  .actions{margin-top:10px}
+  footer{padding:16px 0 0;margin-top:14px;font-size:10px}
+  .tag,.no{border-radius:6px}
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:820px){
+  .hero{padding:56px 0 36px}
+  .hero h1{font-size:31px}
+  .hero .lead{font-size:15.5px}
+  .work{padding:28px 22px 26px}
+  .work-top{flex-direction:column;gap:10px}
+  .tags{margin-left:0;padding-top:0}
+  .cols{grid-template-columns:1fr;gap:22px}
+  .stats{grid-template-columns:repeat(2,1fr);gap:16px}
+  .stat:nth-child(3){border-left:none;padding-left:0}
+  .gallery{grid-template-columns:1fr}
+  .lightbox{padding:16px}
+}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header class="hero">
+    <div class="hero-main">
+    <span class="eyebrow">产品作品集 · 2026</span>
+    <h1>左子仟</h1>
+    <p class="sub">沈阳理工大学 · 自动化 · 2027 届 · 求职方向：产品经理</p>
+    <p class="lead">
+      <b>两个能跑起来的产品，加一套设计方案</b>。都是我一个人从需求定义做到能用的：一个是全链路离线的智能座舱语音 Agent，一个是已上线的 AI 旅行规划工具；另有一套配套 PRD 与指标定义的设备交付管理系统高保真原型。
+    </p>
+    <div class="hero-links">
+      <a class="btn primary" href="https://xiaozhou-cockpit.app.workbuddy.host/?sharecode=TWGGBZPJQB" target="_blank" rel="noopener">打开小舟座舱</a>
+      <a class="btn" href="mailto:zuoziqian0119@163.com">zuoziqian0119@163.com</a>
+      <a class="btn" href="https://github.com/iamzuoziqian" target="_blank" rel="noopener">GitHub 主页</a>
+    </div>
+    </div>
+
+    <div class="cover-strip">
+      <figure><img src="images/cockpit-01.png" alt="小舟座舱"><figcaption>01 · 小舟座舱</figcaption></figure>
+      <figure><img src="images/travel-01.png" alt="拾光旅行"><figcaption>02 · 拾光旅行</figcaption></figure>
+      <figure><img src="images/proto-02-projects.png" alt="设备交付原型"><figcaption>03 · 设备交付原型</figcaption></figure>
+    </div>
+
+    <div class="cover-tags">
+      <span class="tag">需求定义</span>
+      <span class="tag">用户访谈</span>
+      <span class="tag">原型设计</span>
+      <span class="tag">数据分析</span>
+      <span class="tag">项目推进</span>
+      <span class="tag">Prompt 设计</span>
+      <span class="tag">Axure / Figma</span>
+    </div>
+
+    <nav class="toc">
+      <a href="#work-01"><span>01</span>小舟 · 智能座舱车机 Agent</a>
+      <a href="#work-02"><span>02</span>拾光旅行 · AI 旅行规划工具</a>
+      <a href="#work-03"><span>03</span>设备交付进度跟踪系统 · 高保真原型</a>
+    </nav>
+  </header>
+
+  <!-- ================= 作品 01 ================= -->
+  <section class="work" id="work-01">
+    <div class="work-top">
+      <span class="no">01</span>
+      <div>
+        <h2>小舟 · 智能座舱车机 Agent</h2>
+        <p class="work-meta">个人独立项目 · 2026.11</p>
+      </div>
+      <div class="tags">
+        <span class="tag on">已上线</span>
+        <span class="tag">全链路离线</span>
+      </div>
+    </div>
+
+    <p class="lead-line">
+      车机语音助手存在三个共性问题：断网即失效、执行完没有任何反馈、危险操作缺少确认。我从需求定义开始独立完成了整套座舱语音助手，做到常用指令离线可用、每次执行都能看到状态变化、危险动作必须本人确认。
+    </p>
+
+    <figure class="shot">
+      <img src="images/cockpit-01.png" alt="小舟座舱 HMI 对话态">
+    </figure>
+
+    <div class="cols">
+      <div>
+        <h3>项目职责</h3>
+        <ul>
+          <li>拆解车控、诊断、个性化三类场景，确定「离线优先」原则，长尾需求交给模型兜底</li>
+          <li>设计唤醒 → 一句话多意图 → 语音回执的交互链路，用「动作前 / 动作后」状态对照作为用户可见的执行凭证</li>
+          <li>制定危险操作规则：空调、车窗等需发起人原座位二次确认，凭证 90 秒失效、用后即废</li>
+          <li>建立可验证的交付标准，以 26 条意图用例、71 项诊断用例作为每次迭代的回归基线</li>
+        </ul>
+      </div>
+      <div>
+        <h3>成果</h3>
+        <p>实现从本地一键启动到公网 HTTPS 的双形态交付，车控指令执行到状态回读约 10 ms，动作前后逐条可查。</p>
+        <p>安全规则经越权、换座位、凭证过期三类用例验证全部拦截。</p>
+        <p>打包为 83 MB 免安装版本，未装 Python 的电脑解压双击即可使用。</p>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><div class="n">26<small> 条</small></div><div class="l">意图用例回归基线</div></div>
+      <div class="stat"><div class="n">71<small> 项</small></div><div class="l">诊断用例回归基线</div></div>
+      <div class="stat"><div class="n">10<small> ms</small></div><div class="l">指令执行到状态回读</div></div>
+      <div class="stat"><div class="n">83<small> MB</small></div><div class="l">免安装便携版</div></div>
+    </div>
+
+    <div class="gallery">
+      <figure><img src="images/cockpit-02.png" alt="首屏引导"><figcaption>01 · 首屏引导，说一句就收起</figcaption></figure>
+      <figure><img src="images/cockpit-03.png" alt="故障诊断"><figcaption>02 · 故障诊断，DTC 判据取自总线真值</figcaption></figure>
+      <figure><img src="images/cockpit-04.png" alt="习惯学习"><figcaption>03 · 习惯学习，重复的动作提议存成场景</figcaption></figure>
+    </div>
+
+    <div class="actions">
+      <a class="btn primary" href="https://xiaozhou-cockpit.app.workbuddy.host/?sharecode=TWGGBZPJQB" target="_blank" rel="noopener">在线体验</a>
+    </div>
+
+    <p class="work-meta">另有本地部署形态：内置 Python 运行时，拷到没装环境的电脑解压双击即可运行。截图右上角可见「总线真机 / 虚拟 CAN」与实时报文流。</p>
+  </section>
+
+  <!-- ================= 作品 02 ================= -->
+  <section class="work" id="work-02">
+    <div class="work-top">
+      <span class="no">02</span>
+      <div>
+        <h2>拾光旅行 · AI 旅行规划工具</h2>
+        <p class="work-meta">个人独立项目 · 2026.08 - 至今</p>
+      </div>
+      <div class="tags">
+        <span class="tag on">已上线</span>
+        <span class="tag">开源</span>
+      </div>
+    </div>
+
+    <p class="lead-line">
+      做攻略最耗时的两件事：把零散信息拼成一份「哪天去哪、吃什么、住哪」的行程，以及挑酒店时在多个 App 之间来回切。我把这两件事合成了一个工具——填目的地、天数、人数、预算和偏好，直接生成可执行的分天行程，再顺着动线推荐住宿区域，一键跳转 10 个平台查价订房。
+    </p>
+
+    <figure class="shot">
+      <img src="images/travel-01.png" alt="拾光旅行 行程生成输入页">
+    </figure>
+
+    <div class="cols">
+      <div>
+        <h3>项目职责</h3>
+        <ul>
+          <li>需求调研：通过访谈与问卷收集身边人做攻略时卡住的环节，拆出行程生成、地图路线、住宿推荐、多平台预订 4 个模块共 10 项需求</li>
+          <li>产品设计：确定目的地、天数、人数、预算、出行方式、行程节奏、偏好 6 类输入项；设计预算统筹逻辑，用户填的机酒开销先从人均总预算扣掉，剩余部分再分到每天的餐饮、门票与交通</li>
+          <li>AI 落地：接入大模型流式生成结构化行程，约束输出字段让结果能被前端直接渲染；对接高德地图 API 与 POI 检索，用双 Key 架构解决坐标漂移</li>
+          <li>开发上线：独立完成前端与部署，实现小红书攻略自动去广告融合、按动线推荐住宿区域等能力</li>
+        </ul>
+      </div>
+      <div>
+        <h3>成果</h3>
+        <p>已上线对外可用，源码在 GitHub 开源。</p>
+        <p>拆出 10 项产品需求与 6 类行程输入项，串起 10 个订房平台；POI 落点准确率 100%。</p>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><div class="n">10<small> 项</small></div><div class="l">拆解出的产品需求</div></div>
+      <div class="stat"><div class="n">6<small> 类</small></div><div class="l">行程输入项</div></div>
+      <div class="stat"><div class="n">10<small> 个</small></div><div class="l">接入的订房平台</div></div>
+      <div class="stat"><div class="n">100<small>%</small></div><div class="l">POI 落点准确率</div></div>
+    </div>
+
+    <div class="actions">
+      
+      <a class="btn" href="https://github.com/iamzuoziqian/shiguang-travel" target="_blank" rel="noopener">GitHub 源码</a>
+    </div>
+  </section>
+
+  <!-- ================= 作品 03 ================= -->
+  <section class="work" id="work-03">
+    <div class="work-top">
+      <span class="no">03</span>
+      <div>
+        <h2>设备交付进度跟踪系统 · 高保真原型</h2>
+        <p class="work-meta">实习项目 · 2024.07 - 2024.09</p>
+      </div>
+      <div class="tags">
+        <span class="tag on">可交互原型</span>
+        <span class="tag">配套 PRD</span>
+      </div>
+    </div>
+
+    <p class="lead-line">
+      实习时发现，设备交付的进度全靠现场人员报数、项目经理手动汇总 Excel。异常往往滞后几天才被发现，等客户投诉时才知道某个环节早就卡住了；同一批设备的状态，客户、采购、现场各有一份说法。我在实习期内把这套流程设计成了一份可交互的高保真方案。
+    </p>
+
+    <div class="cols">
+      <div>
+        <h3>项目职责</h3>
+        <ul>
+          <li>需求调研：访谈项目经理、现场工程师与客户三类角色，整理功能清单并按优先级排序；对比 6 家同类厂商的交付管理方案</li>
+          <li>产品设计：用 Axure 输出 6 页高保真原型，覆盖登录、项目总览、项目详情、进度填报、异常上报、数据看板</li>
+          <li>规则设计：进度阶段只能按顺序推进不能跳级，需要回退必须走异常上报流程；紧急异常同时推送给项目经理与部门负责人</li>
+          <li>文档产出：撰写 PRD，定义进度填报及时率、异常响应时长、交付准时率 3 项衡量指标</li>
+        </ul>
+      </div>
+      <div>
+        <h3>成果</h3>
+        <p>交付 6 页可交互高保真原型 + 1 套完整 PRD，覆盖 3 类用户角色。</p>
+        <p>这是实习期内的设计方案，未进入开发，所以没有线上地址，下面是完整原型截图。</p>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><div class="n">6<small> 页</small></div><div class="l">高保真原型</div></div>
+      <div class="stat"><div class="n">3<small> 项</small></div><div class="l">衡量指标定义</div></div>
+      <div class="stat"><div class="n">3<small> 类</small></div><div class="l">访谈的用户角色</div></div>
+      <div class="stat"><div class="n">1<small> 套</small></div><div class="l">完整 PRD 文档</div></div>
+    </div>
+
+    <div class="gallery">
+      <figure><img src="images/proto-01-login.png" alt="登录页"><figcaption>01 · 登录页</figcaption></figure>
+      <figure><img src="images/proto-02-projects.png" alt="项目总览页"><figcaption>02 · 项目总览，延误项与风险项自动标色</figcaption></figure>
+      <figure><img src="images/proto-03-detail.png" alt="项目详情页"><figcaption>03 · 项目详情，四张状态卡汇总到货情况</figcaption></figure>
+      <figure><img src="images/proto-04-report.png" alt="进度填报页"><figcaption>04 · 进度填报，阶段只能顺序推进不能跳级</figcaption></figure>
+      <figure><img src="images/proto-05-exception.png" alt="异常上报页"><figcaption>05 · 异常上报，紧急异常同时推送两级负责人</figcaption></figure>
+      <figure><img src="images/proto-06-dashboard.png" alt="数据看板页"><figcaption>06 · 数据看板，落地 3 项衡量指标</figcaption></figure>
+    </div>
+
+    <div class="actions">
+      
+    </div>
+  </section>
+
+  <footer>
+    <p>左子仟 · 产品经理 · 2027 届 · 沈阳理工大学 自动化</p>
+    <p>zuoziqian0119@163.com · <a href="https://github.com/iamzuoziqian" target="_blank" rel="noopener">github.com/iamzuoziqian</a></p>
+    <p>作品 01、02 都有线上地址，可以直接点开用；作品 03 是设计阶段的产物，附完整原型截图与 PRD。</p>
+  </footer>
+
+</div>
+
+<div class="lightbox" id="lightbox"><img src="" alt=""></div>
+
+<script>
+(function(){
+  var lb = document.getElementById('lightbox');
+  var lbImg = lb.querySelector('img');
+  document.querySelectorAll('.shot img, .gallery img').forEach(function(img){
+    img.addEventListener('click', function(){
+      lbImg.src = img.src;
+      lb.classList.add('open');
+    });
+  });
+  lb.addEventListener('click', function(){
+    lb.classList.remove('open');
+    lbImg.src = '';
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ lb.classList.remove('open'); lbImg.src = ''; }
+  });
+})();
+</script>
+</body>
+</html>
